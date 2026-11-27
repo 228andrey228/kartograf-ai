@@ -1,0 +1,5 @@
+# Контекст Ollama по умолчанию на картах до 24 ГБ равен 4k токенов, а через
+# OpenAI-совместимый API его не задать. Поэтому создаём вариант модели:
+#   ollama create kartograf-qwen -f Modelfile
+FROM qwen3.5:4b
+PARAMETER num_ctx 16384
